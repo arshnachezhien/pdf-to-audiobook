@@ -20,7 +20,7 @@ A Python application that converts PDF documents into audio files (MP3) using te
 
 ## Installation
 
-1. Clone this repository.
+1. Clone this repository. https://github.com/arshnachezhien/pdf-to-audiobook.git
 2. Install the required packages:
 
 ```bash
